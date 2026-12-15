@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found | Infinity Digital Development</title>
+  <meta name="description" content="That address is not a page on infinitydigitaldevelopment.com. The main site is infinitydigitaldev.com.">
+  <meta name="theme-color" content="#0a1128">
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://infinitydigitaldev.com/">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="/icon-512.png" sizes="512x512">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="/">
+        <img src="/images/logo.png" alt="Infinity Digital Development logo" width="120" height="40">
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Menu</span>
+        <span class="burger" aria-hidden="true"></span>
+      </button>
+      <nav class="site-nav" id="site-nav">
+        <a href="/#services">Services</a>
+        <a href="/#process">How it works</a>
+        <a href="https://infinitydigitaldev.com">Main site</a>
+        <a class="btn btn-nav" href="https://infinitydigitaldev.com/contact">Get a Quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <article class="container policy">
+      <div class="page-hero">
+        <p>Infinity Digital Development</p>
+        <h1 class="text-gradient">Page not found</h1>
+      </div>
+      <p>That address is not a page on infinitydigitaldevelopment.com. This domain is an alias of <a href="https://infinitydigitaldev.com/">infinitydigitaldev.com</a>.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="/">Homepage</a>
+        <a class="btn btn-glass" href="https://infinitydigitaldev.com/">infinitydigitaldev.com</a>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="/">
+          <img src="/images/logo.png" alt="Infinity Digital Development logo" width="120" height="40">
+        </a>
+        <p>Custom coded AI-powered websites for businesses nationwide. Built for performance, designed to grow.</p>
+        <div class="contact-lines">
+          <a href="tel:+1-970-601-4017">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h4l1.5 4-2.2 1.3a12 12 0 0 0 5.4 5.4L17 11.5 21 13v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2h2Z"/></svg>
+            (970) 601-4017
+          </a>
+          <span>
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11Z"/><circle cx="12" cy="10" r="2.2"/></svg>
+            Denver, CO
+          </span>
+        </div>
+      </div>
+      <div>
+        <p class="footer-title">Services</p>
+        <ul>
+          <li><a href="https://infinitydigitaldev.com/ai-websites">AI Websites</a></li>
+          <li><a href="https://infinitydigitaldev.com/crm-automation">CRM &amp; Automation</a></li>
+          <li><a href="https://infinitydigitaldev.com/swag-stores">Swag Stores</a></li>
+          <li><a href="https://infinitydigitaldev.com/#services">All services</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-title">Company</p>
+        <ul>
+          <li><a href="https://infinitydigitaldev.com">Main site</a></li>
+          <li><a href="https://infinitydigitaldev.com/about">About</a></li>
+          <li><a href="https://infinitydigitaldev.com/contact">Contact</a></li>
+          <li><a href="/privacy.html">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-base">
+      <p>© 2026 Infinity Digital Development. Based in Denver, Colorado.</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.querySelector(".nav-toggle");
+      var nav = document.getElementById("site-nav");
+      if (!btn || !nav) return;
+      function closeNav() {
+        nav.classList.remove("is-open");
+        btn.setAttribute("aria-expanded", "false");
+      }
+      btn.addEventListener("click", function () {
+        var open = nav.classList.toggle("is-open");
+        btn.setAttribute("aria-expanded", open ? "true" : "false");
+      });
+      nav.querySelectorAll("a").forEach(function (link) {
+        link.addEventListener("click", closeNav);
+      });
+      document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape") closeNav();
+      });
+    })();
+  </script>
+</body>
+</html>

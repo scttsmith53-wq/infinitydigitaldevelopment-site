@@ -954,6 +954,22 @@ input {
   text-decoration: underline;
 }
 
+.page-hero p {
+  color: var(--secondary);
+}
+
+.policy a.btn-primary {
+  color: var(--primary);
+}
+
+.policy a.btn-glass {
+  color: var(--on-primary);
+}
+
+.policy a.btn:hover {
+  text-decoration: none;
+}
+
 .policy ul {
   margin: 0.5rem 0 0;
   padding-left: 1.2rem;
